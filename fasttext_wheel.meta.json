@@ -1,0 +1,24 @@
+{
+ "lib": "fasttext_wheel",
+ "top": "fasttext",
+ "roots": [
+  "fasttext"
+ ],
+ "title": "مكتبة fasttext_wheel — مكتبة fasttext للغة APL للغة APL",
+ "funcs": 1,
+ "consts": 0,
+ "mods": [
+  "fasttext",
+  "fasttext.FastText"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 1,
+ "names_added": 0,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/fix/fasttext_wheel_published.json",
+ "func_items": {
+  "فاستيكست_فاست_نص_حمّل_موديل": "fasttext.FastText.load_model"
+ },
+ "const_items": {}
+}
