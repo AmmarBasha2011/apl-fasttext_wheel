@@ -5,20 +5,58 @@
   "fasttext"
  ],
  "title": "مكتبة fasttext_wheel — مكتبة fasttext للغة APL للغة APL",
- "funcs": 1,
- "consts": 0,
+ "funcs": 13,
+ "consts": 6,
  "mods": [
   "fasttext",
-  "fasttext.FastText"
+  "fasttext.FastText",
+  "fasttext.util.util"
  ],
  "dropped_syntax": [],
  "dropped_unresolved": [],
  "names_preserved": 1,
- "names_added": 0,
- "names_published_name_taken": 0,
- "published_table": "/tmp/fix/fasttext_wheel_published.json",
+ "names_added": 18,
+ "names_published_name_taken": [],
  "func_items": {
-  "فاستيكست_فاست_نص_حمّل_موديل": "fasttext.FastText.load_model"
+  "فاستيكست_فاست_نص_اقرأ_ارجس": "fasttext.FastText.read_args",
+  "فاستيكست_فاست_نص_ترين_سوبيرفيسيد": "fasttext.FastText.train_supervised",
+  "فاستيكست_فاست_نص_ترين_ونسوبيرفيسيد": "fasttext.FastText.train_unsupervised",
+  "فاستيكست_فاست_نص_توكينيز": "fasttext.FastText.tokenize",
+  "فاستيكست_فاست_نص_حمّل_موديل": "fasttext.FastText.load_model",
+  "فاستيكست_فاست_نص_سكيبجرام": "fasttext.FastText.skipgram",
+  "فاستيكست_فاست_نص_سوبيرفيسيد": "fasttext.FastText.supervised",
+  "فاستيكست_فاست_نص_كبو": "fasttext.FastText.cbow",
+  "فاستيكست_فاست_نص_يبرينت": "fasttext.FastText.eprint",
+  "فاستيكست_وتيل_وتيل_تيست": "fasttext.util.util.test",
+  "فاستيكست_وتيل_وتيل_جد_نيريست_نيغبور": "fasttext.util.util.find_nearest_neighbor",
+  "فاستيكست_وتيل_وتيل_دونلود_موديل": "fasttext.util.util.download_model",
+  "فاستيكست_وتيل_وتيل_ريدوك_موديل": "fasttext.util.util.reduce_model"
  },
- "const_items": {}
+ "const_items": {
+  "فاستيكست_BOW": "fasttext.BOW",
+  "فاستيكست_EOS": "fasttext.EOS",
+  "فاستيكست_EOW": "fasttext.EOW",
+  "فاستيكست_فاست_نص_BOW": "fasttext.FastText.BOW",
+  "فاستيكست_فاست_نص_EOS": "fasttext.FastText.EOS",
+  "فاستيكست_فاست_نص_EOW": "fasttext.FastText.EOW"
+ },
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "fasttext": {
+    "distributions": {
+     "fasttext-wheel": "0.9.2"
+    },
+    "paths": 19
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "fasttext": {
+   "added": 18,
+   "removed": 0
+  }
+ },
+ "words_before": 1,
+ "words_after": 19
 }
