@@ -1,20 +1,20 @@
 {
-  "name": "fasttext_wheel",
-  "package": "fasttext-wheel",
-  "version": "1.0.0",
-  "title": "مكتبة fasttext_wheel — مكتبة fasttext للغة APL للغة APL",
-  "description": "مكتبة fasttext للغة APL. كلمات عربية للغة APL تلف حزمة fasttext.",
-  "entry": "fasttext_wheel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fasttext-wheel"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fasttext_wheel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fasttext_wheel"
+ "name": "fasttext_wheel",
+ "package": "fasttext-wheel",
+ "version": "1.0.0",
+ "title": "مكتبة fasttext_wheel للغة APL",
+ "description": "مكتبة fasttext للغة APL. كلمات عربية للغة APL تلف حزمة fasttext.",
+ "entry": "fasttext_wheel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fasttext-wheel"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fasttext_wheel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fasttext_wheel"
 }
